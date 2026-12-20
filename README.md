@@ -20,7 +20,7 @@ To access a detailed view of the question papers, navigate to the specific semes
 
 **Year 3(UG III):**
 - [Semester 5](Sem5)
-- Semester 6 (not yet available)
+- [Semester 6](Sem6) (only 2026 sps papers are available)
 
 **Year 4(UG IV/PG I):**
 - Semester 7 (not yet available)
